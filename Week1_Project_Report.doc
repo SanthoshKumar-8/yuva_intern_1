@@ -1,0 +1,139 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat{\fonttbl{\f0\fswiss\fcharset0 Calibri;}{\f1\fmodern\fcharset0 Consolas;}}{\colortbl ;\red23\green54\blue93;\red54\green95\blue145;\red64\green64\blue64;\red240\green244\blue248;\red217\green226\blue243;\red100\green116\blue139;}\paperw12240\paperh15840\margl1152\margr1152\margt1152\margb1152{\header\pard\qr\f0\fs18\cf6 Week 1 Task Report - Python CLI To-Do List Manager\par}{\footer\pard\qc\f0\fs18\cf6 SanthoshKumar-8  |  Page {\field{\*\fldinst PAGE}} of {\field{\*\fldinst NUMPAGES}}\par}
+\pard\sa120\f0\fs38\b\cf1 Week 1 Task Report: Python CLI To-Do List Manager\b0\par\pard\sa240\f0\fs24\i\cf2 Application Design, Modular Implementation, Testing, and Contribution Summary\i0\par
+\trowd\trgaph108\trleft0\clcbpat5\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2600\clcbpat5\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\b\cf1 Field\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\b\cf1 Details\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2600\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Project Title\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Simplified To-Do List Manager (Python CLI Application)\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2600\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Contributor\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Santhosh Kumar (GitHub: SanthoshKumar-8 | santhosh26008@gmail.com)\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2600\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Repository\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 https://github.com/SanthoshKumar-8/yuva_intern_1.git\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2600\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Latest Commits\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 44594f2 (Initial project commit)  ->  43f3c01 (.gitignore & cleanup)\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2600\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Runtime Target\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Python 3.10+ (Verified on Python 3.14.7, Standard Library Only)\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2600\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Report Date\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 December 2, 2026\b0\cell
+\row
+\pard\sa80\fs12\par
+\pard\sa120\fs12\par
+\pard\sb280\sa120\keepn\brdrb\brdrs\brdrw10\brsp40\brdrcf2\f0\fs28\b\cf1 1. Executive Summary & Task Objective\b0\par
+\pard\sa140\sl276\slmult1\f0\fs21\cf3 The Week 1 internship assignment focused on planning, architecting, implementing, documenting, and packaging a command-line interface (CLI) To-Do List Manager in Python. The primary goal was to demonstrate clean software engineering principles - modular separation of concerns, object-oriented design, defensive input validation, persistent storage, and clear documentation - while keeping the deliverable 100% self-contained using only the Python standard library.\par
+\pard\sa140\sl276\slmult1\f0\fs21\cf3 The completed application supports both an interactive menu-driven terminal mode and scriptable one-shot CLI subcommands, backed by atomic JSON persistence, 30 automated unit and integration tests, comprehensive README documentation with flow diagrams and pseudo-code, and a clean distributable ZIP archive.\par
+\pard\sb280\sa120\keepn\brdrb\brdrs\brdrw10\brsp40\brdrcf2\f0\fs28\b\cf1 2. System Architecture & Module Breakdown\b0\par
+\pard\sa140\sl276\slmult1\f0\fs21\cf3 The codebase follows a four-layer architecture separating user interaction (CLI), business rules (TaskManager), domain entities (Task & Priority), and persistence (TaskStorage / JsonTaskStorage):\par
+\trowd\trgaph108\trleft0\clcbpat5\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2200\clcbpat5\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx4900\clcbpat5\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\b\cf1 File / Module\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\b\cf1 Key Symbols\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\b\cf1 Role & Responsibility\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2200\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx4900\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 main.py\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 build_parser(), main()\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Thin entry point; configures argparse subcommands (--file, add, list, done, reopen, remove, detail, clear) and launches TodoCLI when run interactively.\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2200\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx4900\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 todo_app/exceptions.py\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 TodoAppError, ValidationError, TaskNotFoundError, StorageError\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Structured exception hierarchy decoupling domain and persistence errors from terminal printing.\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2200\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx4900\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 todo_app/models.py\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Priority, Task, validate_title(), validate_due_date()\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Domain model dataclass with __post_init__ validation, status transition helpers, and JSON dict serialization.\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2200\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx4900\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 todo_app/storage.py\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 TaskStorage (ABC), JsonTaskStorage, InMemoryTaskStorage\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Abstract persistence contract with atomic temporary-file writes (os.fsync + os.replace) and an in-memory backend for tests.\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2200\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx4900\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 todo_app/manager.py\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 TaskManager\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Service layer handling monotonic ID allocation, CRUD, filtering/sorting, summary counts, and rollback-safe commits.\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2200\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx4900\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 todo_app/cli.py\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 TodoCLI, format_task_table(), format_task_detail()\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Menu loop, dispatch table, validated user prompts with 'c' cancellation, Ctrl+C/EOF safety, and ASCII table formatting.\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2200\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx4900\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 tests/*.py\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 30 unittest cases\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Automated verification across models, storage error recovery, manager logic, interactive CLI, and argparse subcommands.\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2200\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx4900\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 README.md & .gitignore\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Documentation & Git hygiene\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Architecture outline, Mermaid flow diagram, pseudo-code, design rationale, manual test scenarios, and exclusion of __pycache__/tasks.json.\b0\cell
+\row
+\pard\sa80\fs12\par
+\pard\sb280\sa120\keepn\brdrb\brdrs\brdrw10\brsp40\brdrcf2\f0\fs28\b\cf1 3. Key Design Choices & Engineering Practices\b0\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Separation of Concerns: \b0 TaskManager contains zero input() or print() calls, allowing the exact same business logic to power the interactive menu, one-shot CLI commands, and automated tests.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Domain Invariants at Construction: \b0 Task validates its own invariants inside __post_init__ (non-empty title up to 120 chars, description up to 500 chars, valid Priority, ISO YYYY-MM-DD due dates, positive integer IDs), preventing invalid state from entering memory.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Atomic Persistence & Rollback Safety: \b0 JsonTaskStorage.save() writes serialized JSON to a temporary file in the target directory, flushes and fsyncs it, and swaps it atomically via os.replace(). TaskManager builds and saves a candidate task list before mutating self._tasks so failed writes never corrupt in-memory state.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Stable Monotonic IDs: \b0 Task IDs are assigned monotonically (max_id + 1) rather than renumbering remaining tasks after deletion, preventing users from accidentally deleting or completing the wrong item.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Testable CLI Controller: \b0 TodoCLI accepts injectable input_fn and output_stream dependencies, enabling deterministic end-to-end simulation of interactive sessions without spawning brittle terminal processes.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Zero External Dependencies: \b0 Built exclusively with Python standard library modules (dataclasses, enum, abc, json, argparse, pathlib, tempfile, unittest) so it runs immediately on any standard Python 3.10+ installation.\par
+\pard\sb280\sa120\keepn\brdrb\brdrs\brdrw10\brsp40\brdrcf2\f0\fs28\b\cf1 4. Implemented Features & User Workflows\b0\par
+\pard\sb200\sa80\keepn\f0\fs23\b\cf2 Interactive Menu Mode (python main.py)\b0\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  Option 1 (add): Create a task with title, optional description, priority (low/medium/high), and optional due date (YYYY-MM-DD).\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  Option 2 (view/list): Display tasks in a dynamically aligned ASCII table filtered by All/Pending/Completed and sorted by ID, Priority, or Due Date.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  Option 3 (done) & Option 4 (reopen): Transition tasks between pending and completed states while tracking UTC completion timestamps.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  Option 5 (edit): Update any subset of fields on an existing task, keeping defaults on Enter or clearing optional fields with 'none'.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  Option 6 (remove) & Option 7 (clear): Delete individual tasks or clear all completed tasks behind explicit [y/N] confirmation prompts.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  Option 8 (detail): Inspect all metadata and timestamps for a selected task.\par
+\pard\sb200\sa80\keepn\f0\fs23\b\cf2 One-Shot CLI Subcommands\b0\par
+\pard\li240\ri240\sb80\sa20\cbpat4\f1\fs18\cf3 python main.py add "Prepare project report" -p high --due 2026-12-20\par
+\pard\li240\ri240\sb0\sa20\cbpat4\f1\fs18\cf3 python main.py list --status pending --sort priority\par
+\pard\li240\ri240\sb0\sa20\cbpat4\f1\fs18\cf3 python main.py done 1\par
+\pard\li240\ri240\sb0\sa20\cbpat4\f1\fs18\cf3 python main.py detail 1\par
+\pard\li240\ri240\sb0\sa140\cbpat4\f1\fs18\cf3 python main.py remove 1\par
+\pard\sb280\sa120\keepn\brdrb\brdrs\brdrw10\brsp40\brdrcf2\f0\fs28\b\cf1 5. Testing, Verification & Deliverables\b0\par
+\trowd\trgaph108\trleft0\clcbpat5\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2500\clcbpat5\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx6936\clcbpat5\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\b\cf1 Verification Activity\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\b\cf1 Scope Covered\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\b\cf1 Observed Result\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2500\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx6936\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Automated Test Suite\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 python -m unittest discover -s tests -v (test_models, test_storage, test_manager, test_cli)\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 30 tests passed in 0.059s (OK).\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2500\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx6936\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 ZIP Deliverable Check\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Extracted todo_cli_manager.zip to a clean temporary folder; ran --help and unittest\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Exit code 0; all 30 tests passed (0.064s).\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2500\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx6936\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Interactive CLI Demo\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Executed main.py with scripted inputs covering add, view, complete, and exit\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Formatted tables and status updates verified; exit code 0.\b0\cell
+\row
+\trowd\trgaph108\trleft0\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx2500\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx6936\clbrdrt\brdrs\brdrw6\brdrcf6\clbrdrl\brdrs\brdrw6\brdrcf6\clbrdrb\brdrs\brdrw6\brdrcf6\clbrdrr\brdrs\brdrw6\brdrcf6\cellx9936
+\pard\intbl\sa40\sb40\f0\fs20\cf3 GitHub Repository Sync\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Pushed commits 44594f2 and 43f3c01 to origin/main\b0\cell
+\pard\intbl\sa40\sb40\f0\fs20\cf3 Branch main up to date with origin/main; working tree clean.\b0\cell
+\row
+\pard\sa80\fs12\par
+\pard\sb280\sa120\keepn\brdrb\brdrs\brdrw10\brsp40\brdrcf2\f0\fs28\b\cf1 6. My Contribution (SanthoshKumar-8)\b0\par
+\pard\sa140\sl276\slmult1\f0\fs21\cf3 As the owner and author of the repository (SanthoshKumar-8), my contributions encompassed the end-to-end definition, review, verification, and publication of the Week 1 deliverable:\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Project Ownership & Requirements Specification: \b0 Defined the Week 1 task scope, functional requirements (add, view, complete, remove, error handling, documentation, and ZIP packaging), and non-functional goals (modular OOP design and zero-dependency standard Python compatibility).\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Architecture & Design Direction: \b0 Guided the four-layer modular architecture (models, storage, manager, cli, exceptions), dual interactive/one-shot CLI design, and inline documentation of engineering trade-offs.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Code Review & Functional Verification: \b0 Reviewed the implementation and test suites (tests/test_cli.py, tests/test_manager.py, tests/test_storage.py), investigated Python bytecode caching behavior (__pycache__/*.pyc), and validated interactive execution of main.py.\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Version Control & GitHub Deployment: \b0 Initialized the local Git repository, configured the GitHub remote (https://github.com/SanthoshKumar-8/yuva_intern_1.git), created and pushed the initial commit (44594f2 - 'Task manger'), and directed repository hygiene cleanup via .gitignore and untracking generated .pyc/tasks.json artifacts (43f3c01).\par
+\pard\li360\fi-220\sa90\sl260\slmult1\f0\fs21\cf3 \u8226?  \b Deliverable Packaging & Documentation: \b0 Finalized the submission deliverables including the source package, detailed README.md (flow diagram, pseudo-code, manual test scenarios), todo_cli_manager.zip archive, and this project report.\par
+}
