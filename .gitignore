@@ -1,0 +1,12 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local runtime task data
+tasks.json
+
+# Test / coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
